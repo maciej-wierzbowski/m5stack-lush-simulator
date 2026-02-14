@@ -1,0 +1,8 @@
+{
+  "requires": [
+    "CONFIG_SOC_I2S_SUPPORTED=y",
+    "CONFIG_I2S_ENABLE_LEGACY=1",
+    "CONFIG_I2S_ENABLE_NEW=0",
+    "CONFIG_MAIN_TASK_STACK_SIZE=8192"
+  ]
+}
